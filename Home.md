@@ -2,9 +2,11 @@ online doc: https://mr-kelly.github.io/KSFramework/
 
 ## ShowCase(商业案例)
 
-使用KSFramework开发的游戏：
+KSFramework不包含*.so文件，无法很好地查询使用KSFramework开发的游戏，这份showcase列表包括但并不完整，欢迎添加使用KSFramework开发的游戏。
 
-(欢迎大家添加自己的游戏)
+使用KSFramework开发的项目列表（排名不分先后）：
+
+
 
 [仙剑奇侠传4手游](http://www.9game.cn/xjqxcs/)
 
