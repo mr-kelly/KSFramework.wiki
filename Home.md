@@ -18,6 +18,11 @@ KSFramework不包含*.so文件，无法很好地查询使用KSFramework开发的
 
 ![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/天域幻想-logo.png)
 
+[少年剑影](http://www.9game.cn/shaonianjianying/)
+
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/少年剑影-logo.png)
+
+
 [撞击女神](http://u.360.cn/zjns_1)
 
 ![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/撞击女神-logo.png)
