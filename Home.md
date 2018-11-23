@@ -26,4 +26,6 @@ KSFramework不包含.so、.dll文件，无法很好地查询使用KSFramework开
 ![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/撞击女神-logo.png)
 
 
+[巴清传](http://hh.sdo.com/w2/)
 
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/巴清传-logo.png)
