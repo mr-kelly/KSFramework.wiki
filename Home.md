@@ -30,3 +30,6 @@ KSFramework不包含.so、.dll文件，无法很好地查询使用KSFramework开
 
 ![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/巴清传-icon.png)
 
+[七七捕鱼](https://sj.qq.com/myapp/detail.htm?apkName=com.tencent.tmgp.yygame.qiqibuyu&client=tim&ADUIN=569032731&ADSESSION=1542718935&ADTAG=CLIENT.QQ.5585_.0&ADPUBNO=26849)
+
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/七七捕鱼-icon.png)
