@@ -10,22 +10,23 @@ KSFramework不包含.so、.dll文件，无法很好地查询使用KSFramework开
 
 [仙剑奇侠传4手游](http://www.9game.cn/xjqxcs/)
 
-![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/仙剑4-手游-logo.png)
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/仙剑4-手游-icon.png)
 
 [天域幻想](http://www.9game.cn/xjhmjh/)
 
-![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/天域幻想-logo.png)
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/天域幻想-icon.png)
 
 [少年剑影](http://www.9game.cn/shaonianjianying/)
 
-![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/少年剑影-logo.png)
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/少年剑影-icon.png)
 
 
 [撞击女神](http://u.360.cn/zjns_1)
 
-![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/撞击女神-logo.png)
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/撞击女神-icon.png)
 
 
 [巴清传](http://hh.sdo.com/w2/)
 
-![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/巴清传-logo.png)
+![](https://raw.githubusercontent.com/wiki/mr-kelly/KSFramework/images/showcase/巴清传-icon.png)
+
